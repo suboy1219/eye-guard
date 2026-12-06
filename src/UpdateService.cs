@@ -75,6 +75,7 @@ namespace EyeGuard
                 }
             };
             help.DropDownItems.Add("使用说明", null, delegate { Open(ProjectUrl + "#readme"); });
+            help.DropDownItems.Add("GitHub 项目主页", null, delegate { Open(ProjectUrl); });
             help.DropDownItems.Add(check);
             help.DropDownItems.Add("关于", null, delegate
             {
