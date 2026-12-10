@@ -19,6 +19,7 @@ Single executable, about 86 KB. It only needs the built-in .NET Framework 4.x, s
 - **20-20-20 micro reminder**: optional; every 20 minutes a corner toast suggests a 20-second distance break.
 - **Blue-light filter**: adjusts the display color temperature through the GPU gamma ramp. Applies system-wide with negligible CPU cost.
 - **Tray-first**: closing the window only hides it. The tray menu can pause, start a break, open settings, or quit.
+- **Help and updates**: tray menu → Help provides the user guide, GitHub project page, manual update check, and About.
 - **Daily stats**: break count and accumulated screen time for today, reset automatically at midnight.
 - **Persistent settings**: stored in `%APPDATA%\EyeGuard\config.ini`.
 - **Launch at login**: optional, current-user registry only, no administrator rights required.
@@ -168,4 +169,4 @@ TodayWorkSeconds=5420
 
 ## Check for updates
 
-Right-click the system tray icon and choose **Help → Check for updates** (帮助 → 检测更新). The app compares its version with the latest stable GitHub release and offers to open the release page when an update is available. It also reports missing releases and connection errors.
+Right-click the system tray icon and choose **Help → Check for updates** (帮助 → 检测更新). The app compares its version with the latest stable GitHub release and offers to open the release page when an update is available. It also reports missing releases and connection errors. **Help → GitHub project page** opens the source repository directly.
