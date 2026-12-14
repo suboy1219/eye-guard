@@ -2,6 +2,8 @@
 
 # 护眼卫士（EyeGuard）
 
+**EyeGuard is a Windows break reminder and screen color temperature utility with timed breaks, the 20-20-20 rule, full-screen break overlays and blue light filtering.**
+
 官网: [https://suboy1219.github.io/suboy](https://suboy1219.github.io/suboy)
 
 简体中文 | [English](README.en.md)
