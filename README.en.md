@@ -2,7 +2,7 @@
 
 # EyeGuard
 
-官网: [https://suboy1219.github.io/suboy](https://suboy1219.github.io/suboy)
+**Project website:** [English](https://suboy1219.github.io/suboy/en/tools/eye-guard/) · [简体中文](https://suboy1219.github.io/suboy/tools/eye-guard/)
 
 English | [简体中文](README.md)
 
